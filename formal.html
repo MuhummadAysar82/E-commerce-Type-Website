@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formal Shoes</title>
+    <link rel="stylesheet" href="formal.css">
+</head>
+<body>
+    <header>
+        <h1>Explore Our Formal Shoes Collection</h1>
+    </header>
+
+    <section class="product-grid">
+        <div class="product-card">
+            <img id="img1" src="https://img4.dhresource.com/webp/m/0x0/f3/albu/jc/o/30/23771004-8564-457f-8576-91b4903a03cb.jpg" height="220px" alt="1">
+            <h3>Classic Oxford Leather</h3>
+            <p>Rs. 7000</p>
+            <button onclick="addToCart('Classic Oxford Leather', '7000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://knisashop.com/cdn/shop/files/Black-Patant-Derby-Shoes-20500_f2f8c42c-350c-48b7-8477-c39e74c7037f.webp?v=1737724889" height="320px" alt="2">
+            <h3>Premium Derby Black</h3>
+            <p>Rs. 5000</p>
+            <button onclick="addToCart('Premium Derby Black', '5000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://www.carminashoemaker.com/cdnassets/monk_strap_tan_box_calf_80343_l.webp" height="250px" alt="3">
+            <h3>Elegant Monk Strap</h3>
+            <p>Rs. 5999</p>
+            <button onclick="addToCart('Elegant Monk Strap', '5999')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img2" src="https://img.freepik.com/premium-photo/pair-brown-brogue-shoes-isolated-white-background_319172-3018.jpg" height="250px" alt="4">
+            <h3>Brown Brogue Perfection</h3>
+            <p>Rs. 4000</p>
+            <button onclick="addToCart('Brown Brogue Perfection', '4000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img3" src="https://img.staticdj.com/7fa560ee7f875afab4bb7ef24efca8aa_1080x.jpg" height="200px" alt="5">
+            <h3>Glossy Tuxedo Loafers</h3>
+            <p>Rs. 6500</p>
+            <button onclick="addToCart('Glossy Tuxedo Loafers', '6500')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://nicheshoe.in/cdn/shop/products/IMG_0144_800x.jpg?v=1665894229" height="250px" alt="6">
+            <h3>Formal Slip-On Elite</h3>
+            <p>Rs. 4999</p>
+            <button onclick="addToCart('Formal Slip-On Elite', '4999')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://www.voganow.com/cdn/shop/files/VNGS-7771-03_1.jpg?v=1752320315" height="250px" alt="7">
+            <h3>Vintage Wingtip Charm</h3>
+            <p>Rs. 7000</p>
+            <button onclick="addToCart('Vintage Wingtrip Charm', '7000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/613KzlW+6kL._UF350,350_QL80_.jpg" height="250px" alt="8">
+            <h3>Imperial Leather Classic</h3>
+            <p>Rs. 4000</p>
+            <button onclick="addToCart('Imperial Leather Classic', '4000')">Add to Cart</button>
+        </div>
+    </section>
+
+     <div class="cart-sidebar" id="cartSidebar">
+  <button id="closeCart">&times;</button>
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <button id="orderNowBtn" style="display:none;">Order Now</button>
+
+  <form id="orderForm" style="display:none;">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <input type="tel" id="phone" placeholder="+92xxxxxxxxxx" required>
+    <select id="paymentMethod" required>
+      <option value="">Select Payment Method</option>
+      <option value="Cash on Delivery">Cash on Delivery</option>
+      <option value="JazzCash">JazzCash</option>
+      <option value="Easypaisa">Easypaisa</option>
+    </select>
+    <button type="submit">Confirm Order</button>
+  </form>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>ShopEase</h3>
+      <p>Your trusted online store for fashion, Stylish, and more!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.Facebook.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+        <a href="https://www.Twitter.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.what'sApp.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="What'sApp"></a>
+        <p>ShopEase12@gmail.com</p>
+        <p>03217468407</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

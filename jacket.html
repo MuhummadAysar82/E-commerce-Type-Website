@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackets</title>
+    <link rel="stylesheet" href="jacket.css">
+</head>
+<body>
+    <header>
+        <h1>Explore Our Jackets Collection</h1>
+    </header>
+
+    <section class="product-grid">
+        <div class="product-card">
+            <img src="https://amoricanyc.com/cdn/shop/files/Hoody-01-A.jpg?v=1716938146&width=1946" height="450px" alt="Urban jacket">
+            <h3>Urban Explorer Jacket</h3>
+            <p>Rs. 7000</p>
+            <button onclick="addToCart('Urban Explorer Jacket', '7000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/21Tyvr4kCHL._SL500_.jpg" height="450px" alt="Wintershield puffer">
+            <h3>Winter Shield Puffer</h3>
+            <p>Rs. 9000</p>
+            <button onclick="addToCart('Winter Shield Puffer', '9000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/61Yqlx7iF7L._UY1000_.jpg" height="410px" alt="Classic Denim Blaze">
+            <h3>Classic Denim Blaze</h3>
+            <p>Rs. 10000</p>
+            <button onclick="addToCart('Classic Denim Blaze', '10000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://www.westmarine.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw1d577998/images/orig/P012230926_RED_1500.24092019073058.jpg" height="450px" alt="StormRider Windbreaker">
+            <h3>StormRider Windbreaker</h3>
+            <p>Rs.5000</p>
+            <button onclick="addToCart('StormRider Windbreaker', '5000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/61kPd2UtBDL._UY350_.jpg" height="450px" alt="Midnight Leather Luxe">
+            <h3>Midnight Leather Luxe</h3>
+            <p>Rs. 10000</p>
+            <button onclick="addToCart('Midnight Leather Luxe', '10000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img12" src="https://media.atlasformen.com/webmedia/1080by1242/a1/0f/dc/a10fdc4fda0c5e134cbf9ddda939bd50.jpg?w=450" alt="TrailMaster Parka">
+            <h3>TrailMaster Parka</h3>
+            <p>Rs. 12000</p>
+            <button onclick="addToCart('TrailMaster Parks', '12000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://www.snowverb.com/cdn/shop/files/V73A7748_025dbdc4-b2d2-4b7e-9925-a2fe67836b08.jpg?v=1699427325" height="450px" alt="FrostGuard Bomber">
+            <h3>FrostGuard Bomber</h3>
+            <p>Rs. 15000</p>
+            <button onclick="addToCart('FrostGuard Bomber', '15000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img13" src="https://t4.ftcdn.net/jpg/12/65/95/83/360_F_1265958354_FdroobtcDWY0JrW39ZZw9Vcw7ndVyFGx.jpg" height="450px" alt="ShadowHawk Hoodie Jacket">
+            <h3>ShadowHawk Hoodie Jacket</h3>
+            <p>Rs. 4500</p>
+            <button onclick="addToCart('ShadowHawk Hoodie Jacket', '4500')">Add to Cart</button>
+        </div>
+    </section>
+
+     <div class="cart-sidebar" id="cartSidebar">
+  <button id="closeCart">&times;</button>
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <button id="orderNowBtn" style="display:none;">Order Now</button>
+
+  <form id="orderForm" style="display:none;">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <input type="tel" id="phone" placeholder="+92xxxxxxxxxx" required>
+    <select id="paymentMethod" required>
+      <option value="">Select Payment Method</option>
+      <option value="Cash on Delivery">Cash on Delivery</option>
+      <option value="JazzCash">JazzCash</option>
+      <option value="Easypaisa">Easypaisa</option>
+    </select>
+    <button type="submit">Confirm Order</button>
+  </form>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>ShopEase</h3>
+      <p>Your trusted online store for fashion, Stylish, and more!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.Facebook.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+        <a href="https://www.Twitter.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.what'sApp.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="What'sApp"></a>
+        <p>ShopEase12@gmail.com</p>
+        <p>03217468407</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

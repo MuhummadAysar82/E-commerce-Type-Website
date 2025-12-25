@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pants</title>
+    <link rel="stylesheet" href="pant.css">
+</head>
+<body>
+    <header>
+        <h1>Explore are Pants Collection</h1>
+    </header>
+
+    <section class="product-grid">
+        <div class="product-card">
+            <img src="https://img.abercrombie.com/is/image/anf/KIC_155-4505-0386-278_prod1?policy=product-large" height="450px" alt="blue jean">
+            <h3>Blue Jean</h3>
+            <p>Rs. 2000</p>
+            <button onclick="addToCart('Blue Jean', '2000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img00" src="https://i5.walmartimages.com/seo/Asqwmvz-Baggy-Pants-Men-S-formal-Suit-Slanted-Pockets-Straight-Tube-Loose-Fitting-Solid-Color-Comfortable-Daily-Fashion-Casual-Suit-Pants-Mens-Casual_5bbeeb18-b4cb-4051-b1c6-da23374fad08.1d85201d64b3800f0a83c9e97f828939.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF" height="450px" alt="baggy pant">
+            <h3>Baggy pant</h3>
+            <p>Rs. 2000</p>
+            <button onclick="addToCart('Baggy Pant', '2000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img11" src="https://assets.target.com.au/transform/e8bab52d-dd3a-4199-880a-ea78b554c8f0/80_69024825_2-27B54D?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&quality=90&output=webp" height="450px" alt="party pant">
+            <h3>Party Pant</h3>
+            <p>Rs. 2500</p>
+            <button onclick="addToCart('Party Pant', '2500')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img22" src="https://t4.ftcdn.net/jpg/13/67/52/19/360_F_1367521926_iBebUxtL8l7tEO3dplc56xLXqHo7JimM.jpg" height="450px" alt="formal pant">
+            <h3>Formal Pant</h3>
+            <p>Rs. 3500</p>
+            <button onclick="addToCart('Formal Pant', '3500')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img33" src="https://gardenheir.com/cdn/shop/files/le-laboureur-cotton-work-pants-french-green-1.jpg?v=1697472192&width=1946" height="450px" alt="informal pant">
+            <h3>Informal Pant</h3>
+            <p>Rs. 3800</p>
+            <button onclick="addToCart('Informal Pant', '3800')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img44" src="https://thumbs.dreamstime.com/b/blank-dk-cargo-pants-template-isolated-white-background-design-mockups-blank-dk-cargo-pants-template-isolated-340439599.jpg" height="450px" alt="cargo pant">
+            <h3>Cargo Pant</h3>
+            <p>Rs. 4000</p>
+            <button onclick="addToCart('Cargo Pant', '4000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img55" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPkeUVLY21k4iZTAGHa91Jme5bv5ymeCA2CrPt0GyNmp8MAOUF-E6CL5mXoKiFRYrBUO0&usqp=CAU" height="450px" alt="casual pant">
+            <h3>Casual Pant</h3>
+            <p>Rs. 4500</p>
+            <button onclick="addToCart('Casual Pant', '4500')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img id="img66" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSKcUG7p_mK88_LXM2iXEQNUEpYfbuVyobyg&s" alt="loose trouser">
+            <h3>Loose Trouser</h3>
+            <p>Rs. 5000</p>
+            <button onclick="addToCart('Loose Trouser', '5000')">Add to Cart</button>
+        </div>
+    </section>
+
+     <div class="cart-sidebar" id="cartSidebar">
+  <button id="closeCart">&times;</button>
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <button id="orderNowBtn" style="display:none;">Order Now</button>
+
+  <form id="orderForm" style="display:none;">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <input type="tel" id="phone" placeholder="+92xxxxxxxxxx" required>
+    <select id="paymentMethod" required>
+      <option value="">Select Payment Method</option>
+      <option value="Cash on Delivery">Cash on Delivery</option>
+      <option value="JazzCash">JazzCash</option>
+      <option value="Easypaisa">Easypaisa</option>
+    </select>
+    <button type="submit">Confirm Order</button>
+  </form>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>ShopEase</h3>
+      <p>Your trusted online store for fashion, Stylish, and more!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.Facebook.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+        <a href="https://www.Twitter.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.what'sApp.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="What'sApp"></a>
+        <p>ShopEase12@gmail.com</p>
+        <p>03217468407</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

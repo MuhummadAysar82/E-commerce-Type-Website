@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">ShopEase</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <!-- <li><a href="cart.html">Cart</a></li> -->
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to ShopEase</h1>
+            <p>Your favorite online store for quality products</p>
+            <a href="products.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="featured-products">
+  <h2>Featured Products</h2>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaYUYaNaLeCQGtBOc_BPa4y0b2gKzjRtJIug&s" alt="Backpack">
+      <h3>Stylish Backpack</h3>
+      <p>Rs. 5000</p>
+      <button onclick="addToCart('Stylish Backpack', '5000')">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://images.pexels.com/photos/267301/pexels-photo-267301.jpeg?cs=srgb&dl=pexels-pixabay-267301.jpg&fm=jpg" height="183px" alt="Shoes">
+      <h3>Stylish Shoes</h3>
+      <p>Rs. 9000</p>
+      <button onclick="addToCart('Stylish Shoes', '9000')">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://res.cloudinary.com/wc-photo/image/upload/c_fill,w_2300,h_1533,g_center/f_auto/q_auto/v1718609598/cms/Top-Luxury-Watch-Brands-Rolex-_7de496abdb?_a=BAVAfVDW0" height="183px" alt="Watch">
+      <h3>Luxury Watch</h3>
+      <p>Rs. 15000</p>
+      <button onclick="addToCart('Luxury Watch', '15000')">Add to Cart</button>
+    </div>
+  </div>
+
+ <div class="cart-sidebar" id="cartSidebar">
+  <button id="closeCart">&times;</button>
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <button id="orderNowBtn" style="display:none;">Order Now</button>
+
+  <form id="orderForm" style="display:none;">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <input type="tel" id="phone" placeholder="+92xxxxxxxxxx" required>
+    <select id="paymentMethod" required>
+      <option value="">Select Payment Method</option>
+      <option value="Cash on Delivery">Cash on Delivery</option>
+      <option value="JazzCash">JazzCash</option>
+      <option value="Easypaisa">Easypaisa</option>
+    </select>
+    <button type="submit">Confirm Order</button>
+  </form>
+</div>
+</section>
+
+<section class="categories">
+  <h2>Explore Our Stylish Categories</h2>
+  <div class="category-grid">
+    <div class="category-card">
+      <a style="text-decoration: none;" href="shirts.html"><img src="https://m.media-amazon.com/images/I/71ZSquIRMjL._UY1100_.jpg" height="343px" alt="Shirts">
+      <h3>Shirts</h3></a>
+    </div>
+    <div class="category-card">
+      <a style="text-decoration: none;" href="pant.html"><img src="https://mazufashion.com/cdn/shop/files/IMG-6385.png?v=1704333650" height="350px" alt="Pants">
+      <h3>Pants</h3></a>
+    </div>
+    <div class="category-card">
+      <a style="text-decoration: none;" href="jacket.html"><img src="https://img.freepik.com/premium-photo/photorealistic-eye-catching-hyper-realistic-best-quality-image-white-background_643360-494373.jpg" width="280px" alt="Jackets">
+      <h3>Jackets</h3></a>
+    </div>
+    <div class="category-card">
+      <a style="text-decoration: none;" href="sneaker.html"><img src="https://t3.ftcdn.net/jpg/02/77/57/08/360_F_277570866_4paYMmM6jGZC70J4wJhRNlML3JzRWJKQ.jpg" height="188px" alt="Sneakers">
+      <h3>Sneakers</h3></a>
+    </div>
+    <div class="category-card">
+      <a style="text-decoration: none;" href="formal.html"><img src="https://media.istockphoto.com/id/483801167/photo/men-shoes.jpg?s=612x612&w=0&k=20&c=MGJK5W9rS8uyXjTvqq7AoMlYTJF7Ef-XWt2V6jNkTs4=" height="230px" alt="Formal Shoes">
+      <h3>Formal Shoes</h3></a>
+    </div>
+    <div class="category-card">
+      <a style="text-decoration: none;" href="cap.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0tG6GGkg-8UsKW4fsUMFoRWADhjYPHGMckw&s" height="219px" alt="Caps">
+      <h3>Caps</h3></a>
+    </div>
+    <div class="category-card">
+      <a style="text-decoration: none;" href="watches.html"><img src="https://static.vecteezy.com/system/resources/thumbnails/008/083/584/small_2x/men-s-wrist-watch-on-white-background-studio-shoot-photo.jpg" height="186px" alt="Watches">
+      <h3>Watches</h3></a>
+    </div>
+  </div>
+</section>
+
+<section class="why-shopease">
+  <h2>Why ShopEase?</h2>
+  <div class="benefits-grid">
+    <div class="benefit-card">
+      <img src="https://img.freepik.com/premium-vector/fast-delivery-truck-fast-shipping-design-website-mobile-apps_97458-770.jpg" alt="Fast Delivery">
+      <h3>Fast Delivery</h3>
+      <p>Get your orders delivered across Pakistan within 2-3 days.</p>
+    </div>
+    <div class="benefit-card">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/025/262/355/small_2x/easy-returns-logo-trust-badges-easy-returns-icons-vector.jpg" alt="Easy Returns">
+      <h3>Easy Returns</h3>
+      <p>No questions asked! Return within 7 days if you’re not satisfied.</p>
+    </div>
+    <div class="benefit-card">
+      <img src="https://img.freepik.com/free-vector/customer-support-illustration_23-2148903318.jpg?semt=ais_hybrid&w=740&q=80" alt="24/7 Support">
+      <h3>24/7 Support</h3>
+      <p>Always here to help you via call, email or chat.</p>
+    </div>
+    <div class="benefit-card">
+      <img src="https://img.freepik.com/premium-vector/secure-payment-credit-card-icon-with-shield-secure-transaction-vector-stock-illustration_100456-11325.jpg" alt="Secure Payments">
+      <h3>Secure Payments</h3>
+      <p>Trusted payment gateways with cash-on-delivery options.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seasonal-highlights">
+  <h2>Seasonal Highlights</h2>
+  <div class="highlight-grid">
+    <div class="highlight-card">
+      <img src="https://st.depositphotos.com/2422249/3332/i/450/depositphotos_33328025-stock-photo-colorful-t-shirt-with-hangers.jpg" alt="Summer Wear">
+      <div class="highlight-info">
+        <h3>Summer Collection</h3>
+        <p>Light, bright, and stylish – Perfect for the season!</p>
+      </div>
+    </div>
+    <div class="highlight-card">
+      <img src="https://www.mulberryscleaners.com/wp-content/uploads/2019/08/Screen-Shot-2022-05-06-at-9.29.22-AM.png" alt="Winter Wear">
+      <div class="highlight-info">
+        <h3>Winter Specials</h3>
+        <p>Warm & cozy fashion just for you.</p>
+      </div>
+    </div>
+    <div class="highlight-card">
+      <img src="https://img.freepik.com/premium-photo/warm-magical-vibes-beautiful-christmas-interior_123211-4745.jpg" alt="Festive Wear">
+      <div class="highlight-info">
+        <h3>Festive Vibes</h3>
+        <p>Celebrate in style with our new arrivals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>ShopEase</h3>
+      <p>Your trusted online store for fashion, Stylish, and more!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.Facebook.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+        <a href="https://www.Twitter.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.what'sApp.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="What'sApp"></a>
+        <p>ShopEase12@gmail.com</p>
+        <p>03217468407</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

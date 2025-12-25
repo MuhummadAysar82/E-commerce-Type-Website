@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watches</title>
+    <link rel="stylesheet" href="watches.css">
+</head>
+<body>
+    <header>
+        <h1>Explore Our Watches Collection</h1>
+    </header>
+    
+    <section class="product-grid">
+        <div class="product-card">
+            <img src="https://b1355790.smushcdn.com/1355790/wp-content/uploads/2024/12/Gents-Rolex-datejust-side_V1-copy.jpg?lossy=2&strip=1&webp=1" height="230px" alt="1">
+            <h3>Rolex Oyster Perpetual</h3>
+            <p>Rs. 8000</p>
+            <button onclick="addToCart('Rolex Oyster Perpetual', '8000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://cdn.shopify.com/s/files/1/0581/2941/6367/files/5270027_400x400.jpg?v=1725537989" height="230px" alt="2">
+            <h3>Omega Seamaster</h3>
+            <p>Rs. 6000</p>
+            <button onclick="addToCart('Omega Seamaster', '6000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://cdn.swisswatchexpo.com/productphotos/1/24/tag-heuer-carrera-chronograph-skeleton-dial-steel-mens-watch-cbg2010-box-card-57803_c68cd_md.jpg" height="230px" alt="3">
+            <h3>Tag Heuer Carrera</h3>
+            <p>Rs. 2000</p>
+            <button onclick="addToCart('Tag Heuer Carrera', '2000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://watchclick.com/cdn/shop/files/GA-2100HDS-7AER_1_CASIO.jpg?v=1751619336" height="230px" alt="1">
+            <h3>Casio G-Shock</h3>
+            <p>Rs. 2999</p>
+            <button onclick="addToCart('Casio G-Shock', '2999')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://dreamspakistan.com/cdn/shop/products/FS52971.jpg?v=1753361092&width=600" height="230px" alt="1">
+            <h3>Fossil Grant Chronograph</h3>
+            <p>Rs. 7000</p>
+            <button onclick="addToCart('Fossil Grant Chronograph', '7000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://cdn.clothbase.com/uploads/f86c90af-513f-4ef2-af18-67f4d7567fb5/iieloafowzz0fxsvqotw.jpg" height="230px" alt="1">
+            <h3>Tissot Le Locle</h3>
+            <p>Rs. 5999</p>
+            <button onclick="addToCart('Tissot Le Locle', '5999')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://img.drz.lazcdn.com/static/pk/p/1932056270e71c0d5793e2327d92de02.jpg_720x720q80.jpg" height="230px" alt="1">
+            <h3>Citizen Eco-Drive</h3>
+            <p>Rs. 4000</p>
+            <button onclick="addToCart('Citizen Eco-Drive', '4000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.ebayimg.com/images/g/ShYAAOSwEi5n3v3M/s-l1200.jpg" height="230px" alt="1">
+            <h3>Seiko 5 Sports</h3>
+            <p>Rs. 3000</p>
+            <button onclick="addToCart('Seiko 5 Sports', '3000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://img.drz.lazcdn.com/static/pk/p/a583fbf3744577ebecaa9c861d104aaf.jpg_720x720q80.jpg" height="230px" alt="1">
+            <h3>Daniel Wellington Classic</h3>
+            <p>Rs. 1200</p>
+            <button onclick="addToCart('Daniel Wellington Classic', '1200')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://preownedwatches.net/cdn/shop/products/1791353.jpg?v=1734512370" height="230px" alt="1">
+            <h3>Tommy Hilfiger Analog</h3>
+            <p>Rs. 1500</p>
+            <button onclick="addToCart('Tommy Hilfiger Analog', '1500')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/71glbmng3uL._UY1000_.jpg" height="230px" alt="1">
+            <h3>Diesel Mega Chief</h3>
+            <p>Rs. 5000</p>
+            <button onclick="addToCart('Diesel Mega Chief', '5000')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://watchesprime.com/wp-content/uploads/2024/07/mk6642-michael-kors-watch-women-white-dial-metal-stainless-steel-multicolored-strap-quartz-battery-analog-three-hand-lexington_7.webp" height="230px" alt="1">
+            <h3>Michael Kors Lexington</h3>
+            <p>Rs. 3000</p>
+            <button onclick="addToCart('Michael Kors Lexington', '3000')">Add to Cart</button>
+        </div>
+    </section>
+
+    <div class="cart-sidebar" id="cartSidebar">
+  <button id="closeCart">&times;</button>
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <button id="orderNowBtn" style="display:none;">Order Now</button>
+
+  <form id="orderForm" style="display:none;">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <input type="tel" id="phone" placeholder="+92xxxxxxxxxx" required>
+    <select id="paymentMethod" required>
+      <option value="">Select Payment Method</option>
+      <option value="Cash on Delivery">Cash on Delivery</option>
+      <option value="JazzCash">JazzCash</option>
+      <option value="Easypaisa">Easypaisa</option>
+    </select>
+    <button type="submit">Confirm Order</button>
+  </form>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>ShopEase</h3>
+      <p>Your trusted online store for fashion, Stylish, and more!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.Facebook.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+        <a href="https://www.Twitter.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.what'sApp.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="What'sApp"></a>
+        <p>ShopEase12@gmail.com</p>
+        <p>03217468407</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
